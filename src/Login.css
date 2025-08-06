@@ -1,0 +1,76 @@
+/* Background */
+.login-container {
+  background: linear-gradient(to right, #4facfe, #6a11cb);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login box */
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-box input:focus {
+  border-color: #6a11cb;
+  box-shadow: 0px 0px 5px rgba(106, 17, 203, 0.5);
+}
+
+/* Button with animation */
+.btn-animate {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to right, #4facfe, #6a11cb);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn-animate:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #6a11cb, #4facfe);
+}
+
+/* Links */
+.links {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Fade-in effect for form elements */
+.fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Keyframe for fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
